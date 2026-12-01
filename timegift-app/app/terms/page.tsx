@@ -95,7 +95,7 @@ export default function TermsPage() {
 
             <div>
               <h2 className="serif" style={{ fontSize: 24 }}>Contact</h2>
-              <p>hello@timegift.fly.dev</p>
+              <p>TimeGift is provided by 6x7, CVR 46919505, Denmark. Email: <a href="mailto:admin@6x7.gr">admin@6x7.gr</a>.</p>
             </div>
           </section>
         </article>

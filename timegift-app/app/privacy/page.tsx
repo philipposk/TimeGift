@@ -59,7 +59,7 @@ export default function PrivacyPage() {
             <div>
               <h2 className="serif" style={{ fontSize: 24 }}>Your rights</h2>
               <ul>
-                <li>Export everything you&apos;ve put in: email hello@timegift.fly.dev and we&apos;ll send you a JSON dump.</li>
+                <li>Export everything you&apos;ve put in: email admin@6x7.gr and we&apos;ll send you a JSON dump.</li>
                 <li>Delete your account: same email, we remove the row and cascade everything associated.</li>
                 <li>Object to any specific processing: ask, we will explain or remove.</li>
               </ul>
@@ -83,7 +83,7 @@ export default function PrivacyPage() {
 
             <div>
               <h2 className="serif" style={{ fontSize: 24 }}>Contact</h2>
-              <p>hello@timegift.fly.dev</p>
+              <p>TimeGift is provided by 6x7, CVR 46919505, Denmark, which is responsible for your data. Email: <a href="mailto:admin@6x7.gr">admin@6x7.gr</a>.</p>
             </div>
           </section>
         </article>
